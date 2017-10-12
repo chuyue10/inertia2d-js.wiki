@@ -1,8 +1,9 @@
 # Intertia 2D Wiki Home
 ## todo list for ria
-* write some code and tests to make sure the environment is set up correctly
+* ~~set up testing~~
+* set up eslint
+* figure out if build scripts are needed
 * set up base html for console testing?
-* set up eslint, maybe so build scripts???
 
 ## Tentative Todo List
 * write documentation for setting up environment (npm, mocha, expect), npm init etc
