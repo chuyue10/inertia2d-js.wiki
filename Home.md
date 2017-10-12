@@ -2,8 +2,10 @@
 ## todo list for ria
 * ~~set up testing~~
 * set up eslint
+* implement something to test out environment and workflow
+* setup a html file to test in console
+* figure out if webpack is needed
 * figure out if build scripts are needed
-* set up base html for console testing?
 
 ## Tentative Todo List
 * write documentation for setting up environment (npm, mocha, expect), npm init etc
