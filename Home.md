@@ -23,6 +23,17 @@
 ## Coding Style
 https://github.com/airbnb/javascript The style checker (eslint) is has been set up to use this configuration. It also has some examples of useful ES6 syntax and the proper style for them.
 
+## Testing
+Mocha with [expect.js](https://github.com/mjackson/expect) is setup for this project. 
+
+### Run All Test
+Run this from time to time to make sure you didn't break anything with your changes.
+`npm test`
+
+## Run Single Test File
+This is good for working on a specific feature. You can run the test for it while adding changes.
+`npm test the/path/to/your/test/file.js` Ex. `npm test test/index.js`
+
 ## Code Submission Procedure
 ### Git Startup Guide ###
 https://www.atlassian.com/git/tutorials/comparing-workflows
