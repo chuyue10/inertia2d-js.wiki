@@ -16,7 +16,7 @@
 
 ## Dev Environment Setup
 * Have NPM https://www.npmjs.com/ installed. Up to date version preferred.
-* Have an editor with eslint plugin. I like VS Code but Atom/Sublime/whatever should also have a plugin.
+* Have an editor with eslint plugin installed. I like VS Code but Atom/Sublime/whatever should also have a plugin. Just use whatever you are familiar with.
 * Clone the project into local machine.
 * Navigate to the base directory of the project and run `npm install`.
 
