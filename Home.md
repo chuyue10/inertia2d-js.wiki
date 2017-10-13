@@ -38,6 +38,15 @@ This is good for working on a specific feature. You can run the test for it whil
 `npm test the/path/to/your/test/file.js` Ex. `npm test test/index.js`
 
 ## Code Submission Procedure
+A good work flow might be (don't have to follow all of it especially middle but working on a local branch is probably a good idea since we're using pull requests):
+1. Pull latest from mainline into your local mainline.
+2. Create and switch to a local branch.
+3. Work on local branch for complete feature (cycle of write test -> write code -> write test)
+4. Run all test one last time to make sure everything is still working.
+5. Push code to remote branch (This is NOT the remote mainline, but a remote of your current branch).
+6. Make a pull request from the branch (head is mainline, compare is your branch) and have people review it.
+7. After review and revision merge the branch into mainline and delete the extra branch.
+
 ### Git Startup Guide ###
 https://www.atlassian.com/git/tutorials/comparing-workflows
 This covers all the stuff we should need unless something goes wrong. Read the part about pull requests in particular. Actually just read the whole thing it's a very useful document.
