@@ -28,6 +28,7 @@ Mocha with [expect.js](https://github.com/mjackson/expect) is setup for this pro
 
 ### Run All Test
 Run this from time to time to make sure you didn't break anything with your changes.
+
 `npm test`
 
 ## Run Single Test File
