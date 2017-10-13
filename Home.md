@@ -38,6 +38,7 @@ This is good for working on a specific feature. You can run the test for it whil
 `npm test the/path/to/your/test/file.js` Ex. `npm test test/index.js`
 
 ## Code Submission Procedure
+### Workflow ###
 A good work flow might be (don't have to follow all of it especially middle but working on a local branch is probably a good idea since we're using pull requests):
 1. Pull latest from mainline into your local mainline.
 2. Create and switch to a local branch.
