@@ -47,6 +47,7 @@ Some may say commit early commit often, it's probably better to commit in logica
 
 ### Pull Request ###
 https://yangsu.github.io/pull-request-tutorial/
+
 https://help.github.com/articles/about-pull-requests/
 
 ## Resources ##
