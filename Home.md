@@ -19,6 +19,7 @@
 * Have an editor with eslint plugin installed. I like VS Code but Atom/Sublime/whatever should also have a plugin. Just use whatever you are familiar with.
 * Clone the project into local machine.
 * Navigate to the base directory of the project and run `npm install`.
+* You can make sure that tests are running correctly by running `npm test`.
 
 ## Coding Style
 https://github.com/airbnb/javascript The style checker (eslint) is has been set up to use this configuration. It also has some examples of useful ES6 syntax and the proper style for them.
