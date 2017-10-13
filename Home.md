@@ -14,8 +14,10 @@
 * notes on box2d library - something for each file - what each file does, maybe some explanation for each the functions too
 * code contributing procedure
 
+## Dev Environment Setup
+
 ## Coding Style
-https://github.com/airbnb/javascript
+https://github.com/airbnb/javascript The style checker (eslint) is has been set up to use this configuration. It also has some examples of useful ES6 syntax and the proper style for them.
 
 ## Code Submission Procedure
 ### Git Startup Guide ###
