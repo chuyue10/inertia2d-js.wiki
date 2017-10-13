@@ -1,8 +1,8 @@
 # Intertia 2D Wiki Home
 ## todo list for ria
 * ~~set up testing~~
-* set up eslint
-* implement something to test out environment and workflow
+* ~~set up eslint~~
+* ~~implement something to test out environment and workflow~~
 * setup a html file to test in console
 * figure out if webpack is needed
 * figure out if build scripts are needed
