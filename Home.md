@@ -24,7 +24,7 @@
 https://github.com/airbnb/javascript The style checker (eslint) is has been set up to use this configuration. It also has some examples of useful ES6 syntax and the proper style for them.
 
 ## Testing
-Mocha with [expect.js](https://github.com/mjackson/expect) is setup for this project. 
+Mocha with [expect.js](https://github.com/mjackson/expect) is set up for this project. 
 
 ### Run All Test
 Run this from time to time to make sure you didn't break anything with your changes.
