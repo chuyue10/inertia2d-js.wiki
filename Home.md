@@ -16,3 +16,6 @@
 
 ## Coding Style
 https://github.com/airbnb/javascript
+
+## Code Submission Procedure
+https://www.atlassian.com/git/tutorials/comparing-workflows
