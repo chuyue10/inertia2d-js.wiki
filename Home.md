@@ -3,7 +3,7 @@
 * ~~set up testing~~
 * ~~set up eslint~~
 * ~~implement something to test out environment and workflow~~
-* setup a html file to test in console
+* setup a html file to test in console - save for later, set up different html/js with rendering that uses the physics engine for visual testing - this should eventually be expanded into implmenting the demos that box2d comes with
 * figure out if webpack is needed
 * figure out if build scripts are needed
 
