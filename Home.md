@@ -46,6 +46,7 @@ This covers all the stuff we should need if nothing goes wrong. Read the part ab
 Some may say commit early commit often, it's probably better to commit in logical chunks (per class, with working and passing tests) so that the git history is easier to read down the line and merging/reverting is easier. If you have reach some milestone in writing some code you can stage the changes to be commited, or commit now, and then amend to the commit later on with the completed feature so that all changes are in the same commit. Ideally it would be one commit each time some code is merged into mainline.
 
 ### Pull Request ###
+https://yangsu.github.io/pull-request-tutorial/
 https://help.github.com/articles/about-pull-requests/
 
 ## Resources ##
